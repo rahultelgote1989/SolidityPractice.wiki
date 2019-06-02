@@ -1,4 +1,18 @@
+** Function Modifiers:
 
+
+    pragma solidity ^0.5.0;
+    contract MyKontract {    
+        bool isEven = false;    
+        modifier validateEven(uint _number) {        
+            if (_number % 2 != 0) {revert();}
+            _;        
+        }
+    
+        function getMeSquare(uint _number) public pure validateEven(_number) {
+            _number = _number + 10;
+        }
+    }
 
 FallBack Function:
 * In Solidity, a contract may have precisely one unnamed function, which cannot have arguments, nor return anything.
