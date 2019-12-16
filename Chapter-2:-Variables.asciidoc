@@ -30,7 +30,7 @@ contract StateVariables {
 ```
 
 **Address**
-```solidity
+
 
 Solidity has an extra variable compared to other languages called Address. This address type actually represents the Etherum or address on a blockchain. This address type holds special methods and attributes.
 
