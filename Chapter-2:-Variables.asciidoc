@@ -13,3 +13,17 @@ contract StateVariables {
     string user_name; //state variable
 }
 ```
+
+State Constant Variables
+The difference between state variable and constant state variable is you can modify the state variable but you can not modify or change values of a constant state variable. Solidity will throw an error if you try to do so.
+
+```solidity
+pragma solidity >=0.5.11 <0.6.0;
+
+contract StateVariables {
+    uint state_variable; // State variable  
+    string user_name; //state variable
+    uint constant customer_id = 123123123; //constant state variable
+    string constant gender = "female"; //constant state variable
+}
+```
