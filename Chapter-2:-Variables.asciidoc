@@ -1,0 +1,15 @@
+Chapter 02: Variables
+
+2.1: State Variables
+
+Variables whose values are stored permanently in the contract storage. 
+State variables are defined at contract level i.e. outside of all functions including constructor also.
+
+```solidity
+pragma solidity >=0.5.11 <0.6.0;
+
+contract StateVariables {
+    uint state_variable; // State variable  
+    string user_name; //state variable
+}
+```
