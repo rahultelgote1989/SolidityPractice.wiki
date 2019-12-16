@@ -28,3 +28,22 @@ contract StateVariables {
     string constant gender = "female"; //constant state variable
 }
 ```
+
+**Address**
+```solidity
+
+Solidity has an extra variable compared to other languages called Address. This address type actually represents the Etherum or address on a blockchain. This address type holds special methods and attributes.
+
+The variable of type address can be declared as:
+    address <variable name>
+
+Address type comes into two types:
+    1. address: Holds a 20 Byte of value
+    2. address payable: same as address but with additional methods transfer and send
+
+The difference between 'address' and 'address payable' is 'address payable' can transfer or receive ether or an amount whereas 'address' can not.
+
+Implicit Conversion:
+    1. Conversion from address payable to address is allowed
+    2. Conversion from address to address payable is not allowed
+
