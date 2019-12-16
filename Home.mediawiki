@@ -3,5 +3,5 @@ Welcome to the SolidityPractice wiki!
 contract MyContract() {
 
 }
-
+```
 Hello there this is smart contract tutorials
