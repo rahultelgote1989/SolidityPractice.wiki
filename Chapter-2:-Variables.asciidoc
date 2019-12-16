@@ -38,8 +38,9 @@ The variable of type address can be declared as:
     address <variable name>
 
 Address type comes into two types:
-    1. address: Holds a 20 Byte of value
-    2. address payable: same as address but with additional methods transfer and send
+
+1. address: Holds a 20 Byte of value
+2. address payable: same as address but with additional methods transfer and send
 
 The difference between 'address' and 'address payable' is 'address payable' can transfer or receive ether or an amount whereas 'address' can not.
 
