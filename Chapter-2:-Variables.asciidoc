@@ -45,6 +45,15 @@ Address type comes into two types:
 The difference between 'address' and 'address payable' is 'address payable' can transfer or receive ether or an amount whereas 'address' can not.
 
 Implicit Conversion:
+
 1. Conversion from address payable to address is allowed
 2. Conversion from address to address payable is not allowed
 
+Explicit Conversion:
+The address(X) can be converted to address payable in below cases:
+
+1. if X is of integer type
+2. if X is of fixed byte type or literal
+3. if a contract has a 'payable' fallback function 
+
+If x is a contract without the payable fallback function, the address(x) is of type address.
