@@ -1,0 +1,7 @@
+There are two types of function calls in Solidity: Internal that do not create an actual EVM call and External that create an EVM call. There are 4 types:
+1. Internal
+2. External
+3. public
+4. private
+
+    *1. Internal:*
