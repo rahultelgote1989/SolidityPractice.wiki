@@ -5,3 +5,4 @@ There are two types of function calls in Solidity: Internal that do not create a
 4. private
 
 **1. Internal:**
+Internal functions can only be called inside the current contract i.e. inside the current code unit, it may include internal library functions and inherited functions because they cannot be executed outside of the context of the current contract. Internal functions can be called without using <font color="green"> Some green text </font>
