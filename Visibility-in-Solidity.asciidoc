@@ -27,12 +27,42 @@ contract Customer {
     
 }
 ```
-```solidity
-pragma solidity ^0.5.11 <0.7.0;
 
-contract Parent {
-    function foobar(uint a) private pure returns(uint b) {
-        return a + 1;
+We will see examples of private, public, internal and external
+
+```solidity
+pragma solidity ^0.5.11;
+
+contract Customer {
+    
+    uint private customer_id;
+    string public first_name;
+    string public last_name = "Telgote";
+    uint private phone_number = 9999999999;
+    uint public account_number = 1223334444;
+
+    
+    function get_first_name(uint cust_id) public returns (string memory) {
+        return first_name;
+    }
+    
+    function get_customer_id(uint ph_number) internal pure returns(uint){
+        return customer_id;
+    }
+    
+    function get_phone_number(uint cust_id) private returns(uint){
+        return phone_number;
+    }
+    
+}
+
+
+contract Loan is Customer {
+    
+    function get_customer() public {
+        Customer cust = Customer(123456789);
+        string memory cust_name = cust.get_first_name(123456789);
+        uint contact = cust.get_phone_number(123456789);
     }
 }
 ```
