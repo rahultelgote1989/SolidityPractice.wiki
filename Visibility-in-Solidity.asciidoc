@@ -69,4 +69,5 @@ contract Loan is Customer {
 
 If you compile the above code snippet; you should get an error for cust.get_phone_number(123456789) line like shown in the below screenshot
 
-file:///C:/Users/watson/Downloads/visibility_error.PNG
+TypeError: Member "get_phone_number" not found or not visible after argument-dependent lookup in contract Customer.
+uint contact = cust.get_phone_number(123456789);
