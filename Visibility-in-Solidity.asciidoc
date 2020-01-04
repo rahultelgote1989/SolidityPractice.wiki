@@ -66,3 +66,6 @@ contract Loan is Customer {
     }
 }
 ```
+
+If you compile the above code snippet; you should get an error for cust.get_phone_number(123456789) line like shown in the below screenshot
+
