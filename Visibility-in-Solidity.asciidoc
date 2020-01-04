@@ -71,3 +71,7 @@ If you compile the above code snippet; you should get an error for cust.get_phon
 
 TypeError: Member "get_phone_number" not found or not visible after argument-dependent lookup in contract Customer.
 uint contact = cust.get_phone_number(123456789);
+
+<div class="text-purple">
+  This text is purple, <a href="#" class="text-inherit">including the link</a>
+</div>
