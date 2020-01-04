@@ -1,8 +1,19 @@
 There are two types of function calls in Solidity: Internal that do not create an actual EVM call and External that create an EVM call. There are 4 types:
-1. Internal
-2. External
-3. public
-4. private
+
+- 1. Internal
+- 2. External
+- 3. public
+- 4. private
 
 **1. Internal:**
-Internal functions can only be called inside the current contract i.e. inside the current code unit, it may include internal library functions and inherited functions because they cannot be executed outside of the context of the current contract. Internal functions can be called without using <font color="green"> Some green text </font>
+Internal functions can only be called inside the current contract i.e. inside the current code unit, it may include internal library functions and inherited functions because they cannot be executed outside of the context of the current contract. Internal functions can be called without using 'this'.
+
+```solidity
+pragma solidity ^0.5.11 <0.7.0;
+
+contract Parent {
+    function foobar(uint a) private pure returns(uint b) {
+        return a + 1;
+    }
+}
+```
